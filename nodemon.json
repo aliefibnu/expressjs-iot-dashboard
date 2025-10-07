@@ -1,0 +1,6 @@
+{
+  "watch": ["src"],
+  "ext": "js,json",
+  "execute": "node index.js",
+  "delay": "2500ms"
+}
